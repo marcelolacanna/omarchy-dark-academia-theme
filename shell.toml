@@ -1,0 +1,151 @@
+# Dark Academia: the shell surfaces.
+#
+# The bar is the shelf: dark walnut, parchment lettering, and the gold of the
+# spines for whatever asks for attention. Panels are leather covers with a
+# gilt fillet. The tooltip is a library card: light paper and ink.
+#
+# This replaces the whole file Omarchy would generate, so every section is
+# here. No trailing comments on value lines.
+
+[bar]
+background       = "#110D0A"
+background-alpha = 0.96
+text             = "#E6D9BE"
+# Recording, dictation, alerts, updates: gold, nothing else.
+active           = "#D9B26A"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(d8b46aff) rgba(8e3b2fff) 135deg"
+active-border-foreground = "#C9A45C"
+
+[controls]
+# At rest, worn parchment; on hover, parchment; on focus, gold.
+normal-color        = "#CDBF9F"
+normal-fill-alpha   = 0.03
+normal-border       = "#3B2B21"
+normal-border-width = 1
+normal-border-alpha = 0.9
+
+hover-cursor-color        = "#E6D9BE"
+hover-cursor-fill-alpha   = 0.06
+hover-cursor-border       = "#C9A45C"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.45
+
+focus-color        = "#D9B26A"
+focus-fill-alpha   = 0.09
+focus-border       = "#C9A45C"
+focus-border-width = 1
+focus-border-alpha = 0.75
+
+selected-color        = "#F4EBD6"
+selected-fill-alpha   = 0.13
+selected-border       = "#C9A45C"
+selected-border-width = 1
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.2
+selection-fill-alpha = 0.3
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+# A leather cover one step above the bar, with the gilt fillet.
+background       = "#1C1510"
+background-alpha = 0.97
+text             = "#E6D9BE"
+border           = "hyprland.active-border"
+border-alpha     = 0.9
+border-width     = 1
+
+[tooltip]
+# A library card: paper and ink.
+background       = "#E6D9BE"
+background-alpha = 0.98
+text             = "#1C1510"
+border           = "#8E6B4A"
+border-alpha     = 0.9
+border-width     = 1
+
+[notifications]
+background       = "#1C1510"
+background-alpha = 0.97
+text             = "#E6D9BE"
+border           = "hyprland.active-border"
+border-alpha     = 0.9
+border-width     = 1
+# The countdown burns like a wick.
+countdown        = "#C97C45"
+
+[launcher]
+background                = "#1C1510"
+background-alpha          = 0.97
+text                      = "#E6D9BE"
+border                    = "hyprland.active-border"
+border-alpha              = 0.9
+border-width              = 1
+scrim                     = "#0B0806"
+scrim-alpha               = 0.55
+selected-background       = "#C9A45C"
+selected-background-alpha = 0.12
+selected-text             = "#EACB8A"
+selected-border           = "#C9A45C"
+selected-border-alpha     = 0.5
+
+[menu]
+background                = "#1A130F"
+background-alpha          = 0.97
+text                      = "#E6D9BE"
+border                    = "hyprland.active-border"
+border-alpha              = 0.9
+border-width              = 1
+scrim                     = "#0B0806"
+scrim-alpha               = 0.55
+selected-background       = "#C9A45C"
+selected-background-alpha = 0.12
+selected-text             = "#EACB8A"
+selected-border           = "#C9A45C"
+selected-border-alpha     = 0.5
+
+[polkit]
+background       = "#1A130F"
+background-alpha = 0.98
+text             = "#E6D9BE"
+# Sealing wax for errors.
+text-error       = "#DE7A68"
+border           = "hyprland.active-border"
+border-error     = "#C65D4E"
+border-alpha     = 0.9
+border-width     = 1
+scrim            = "#0B0806"
+scrim-alpha      = 0.6
+accent           = "#C9A45C"
+
+[lock]
+background       = "#0B0806"
+background-alpha = 0.82
+text             = "#E6D9BE"
+placeholder      = "#8C7B63"
+text-error       = "#DE7A68"
+border           = "hyprland.active-border"
+border-active    = "hyprland.active-border"
+border-error     = "#C65D4E"
+border-alpha     = 0.9
+border-width     = 1
+selection        = "#C9A45C"
+selection-alpha  = 0.4
+
+[image-picker]
+text                    = "#E6D9BE"
+selected-border         = "#C9A45C"
+selected-border-alpha   = 1.0
+unselected-border       = "#3B2B21"
+unselected-border-alpha = 0.9

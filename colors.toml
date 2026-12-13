@@ -1,0 +1,54 @@
+# Dark Academia: a library after dark, by candlelight.
+#
+# Near-black walnut for the field, parchment for the text, the old gold of
+# tooled spines for whatever matters, and an old study's inks for the rest:
+# sealing wax, ivy, iron-gall blue, verdigris, mulberry and calfskin.
+#
+# No trailing comments on value lines: some apps read the rest of the line as
+# part of the value.
+
+mode = "dark"
+
+# Old gold, as on a book's spine: focus, links, the window rail.
+accent = "#C9A45C"
+selection = "#3B2B21"
+selection_background = "#3B2B21"
+selection_foreground = "#F4EBD6"
+muted = "#8C7B63"
+
+# Walnut, from the deepest shadow to the leather of a cover.
+background = "#16110D"
+dark_background = "#110D0A"
+darker_background = "#0B0806"
+lighter_background = "#231A14"
+
+# Parchment.
+foreground = "#E6D9BE"
+dark_foreground = "#7A6B57"
+light_foreground = "#CDBF9F"
+bright_foreground = "#F4EBD6"
+
+# Gilt fading into sealing wax, on the diagonal, like a book's gilded edge.
+hyprland_active_border = "rgba(d8b46aff) rgba(8e3b2fff) 135deg"
+hyprland_inactive_border = "rgba(3b2b21cc)"
+
+red = "#C65D4E"
+yellow = "#D9B26A"
+orange = "#C97C45"
+green = "#8A9E6A"
+cyan = "#6FA39A"
+blue = "#7C93AE"
+magenta = "#A9708F"
+brown = "#8E6B4A"
+
+bright_red = "#DE7A68"
+bright_yellow = "#EACB8A"
+bright_green = "#A7BB86"
+bright_cyan = "#92C1B7"
+bright_blue = "#9DB1C8"
+bright_magenta = "#C792AE"
+
+# App icons (with the Papercraft icon set): gold leaf on leather, a wax seal.
+icon_main = "#C9A45C"
+icon_main_end = "#9C7A3C"
+icon_mark = "#9E3F32"

@@ -1,0 +1,131 @@
+/*
+ * Dark Academia: GTK 4 / libadwaita surfaces (Papers, Zathura, Zenity...).
+ *
+ * libadwaita ignores `gtk-theme` and paints from its own named palette; this
+ * file replaces it. Omarchy links ~/.config/gtk-4.0/gtk.css to the active
+ * theme's copy, so it only applies while Dark Academia is active. GTK 3 apps do not
+ * read it.
+ *
+ * Opaque surfaces: walnut and leather, not glass. Window titles are set in
+ * EB Garamond when it is installed, like a book's spine, falling back to the
+ * system serif; everything else keeps the system font, which reads better at
+ * small sizes.
+ *
+ * GTK reads CSS at startup: close and reopen an app to see a change.
+ *
+ * Colours (colors.toml):
+ *   background         #16110D   dark_background #110D0A
+ *   lighter_background #231A14   selection       #3B2B21
+ *   foreground         #E6D9BE   accent          #C9A45C
+ */
+
+:root {
+  --view-bg-color: #16110D;
+  --view-fg-color: #E6D9BE;
+
+  --window-bg-color: #110D0A;
+  --window-fg-color: #E6D9BE;
+  --headerbar-bg-color: #110D0A;
+  --headerbar-fg-color: #E6D9BE;
+  --headerbar-border-color: #3B2B21;
+  --headerbar-backdrop-color: #110D0A;
+  --headerbar-shade-color: rgba(6, 3, 2, 0.5);
+
+  --sidebar-bg-color: #1C1510;
+  --sidebar-fg-color: #E6D9BE;
+  --sidebar-backdrop-color: #1C1510;
+  --sidebar-border-color: #3B2B21;
+  --sidebar-shade-color: rgba(6, 3, 2, 0.4);
+
+  --secondary-sidebar-bg-color: #16110D;
+  --secondary-sidebar-fg-color: #E6D9BE;
+  --secondary-sidebar-backdrop-color: #16110D;
+  --secondary-sidebar-border-color: #3B2B21;
+  --secondary-sidebar-shade-color: rgba(6, 3, 2, 0.4);
+
+  --card-bg-color: #231A14;
+  --card-fg-color: #E6D9BE;
+  --card-shade-color: rgba(6, 3, 2, 0.4);
+  --thumbnail-bg-color: #231A14;
+  --thumbnail-fg-color: #E6D9BE;
+
+  --popover-bg-color: #1C1510;
+  --popover-fg-color: #E6D9BE;
+  --popover-shade-color: rgba(6, 3, 2, 0.5);
+  --dialog-bg-color: #1C1510;
+  --dialog-fg-color: #E6D9BE;
+
+  --shade-color: rgba(6, 3, 2, 0.4);
+  --scrollbar-outline-color: rgba(6, 3, 2, 0.6);
+
+  /* Gold of the spines. Dark ink goes on gold (8.6:1), not white. */
+  --accent-bg-color: #C9A45C;
+  --accent-fg-color: #16110D;
+  --accent-color: #D9B26A;
+
+  /* Sealing wax. */
+  --destructive-bg-color: #9E3F32;
+  --destructive-fg-color: #F4EBD6;
+  --destructive-color: #DE7A68;
+  /* Ivy. */
+  --success-bg-color: #8A9E6A;
+  --success-fg-color: #16110D;
+  --success-color: #A7BB86;
+  /* Amber. */
+  --warning-bg-color: #D9B26A;
+  --warning-fg-color: #16110D;
+  --warning-color: #EACB8A;
+  --error-bg-color: #9E3F32;
+  --error-fg-color: #F4EBD6;
+  --error-color: #DE7A68;
+}
+
+/* The window title, like a book's spine. */
+headerbar .title,
+windowtitle .title,
+.title-1, .title-2, .title-3 {
+  font-family: "EB Garamond", serif;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+headerbar .title,
+windowtitle .title {
+  font-size: 1.2em;
+}
+
+/* Menus and popovers: a leather cover with a gilt fillet. */
+popover > contents {
+  background-color: #1C1510;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  box-shadow: 0 6px 18px rgba(6, 3, 2, 0.5);
+}
+
+popover > arrow {
+  background-color: #1C1510;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+}
+
+popover.menu separator,
+popover modelbutton separator {
+  background-color: rgba(201, 164, 92, 0.18);
+}
+
+/*
+ * libadwaita mixes the accent into its surfaces even when the variables above
+ * are set, so with this gold every panel would come out gilded. The surfaces
+ * are pinned here as real background-color values; keep them equal to
+ * --sidebar-bg-color and --view-bg-color.
+ */
+.sidebar-pane,
+.sidebar-pane .navigation-sidebar,
+.navigation-sidebar,
+.sidebar-pane > * {
+  background-color: #1C1510;
+}
+
+.content-pane,
+.view,
+scrolledwindow > viewport > widget {
+  background-color: #16110D;
+}
