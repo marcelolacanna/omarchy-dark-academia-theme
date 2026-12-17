@@ -61,34 +61,7 @@ and login screens. On top of that, it ships its own:
 
 Body text is 13.4:1 against the background, the accent 8:1, and every terminal colour at least 4.5:1.
 
-## Optional extras
-
-These change things beyond the theme, so they are left to you.
-
-### Window motion
-
-`extras/hyprland.lua` adds the theme's motion and shape: the focused window in
-full light and the rest dimmed, as if under a lamp; warm, long candle shadows;
-corners like a book cover's; and workspaces that turn like pages. Omarchy never
-loads Lua from an installed theme, so copy it next to your Hyprland config:
-
-```bash
-cp ~/.config/omarchy/themes/dark-academia/extras/hyprland.lua ~/.config/hypr/dark-academia.lua
-```
-
-Then add this to the end of `~/.config/hypr/hyprland.lua`, so it only applies
-while Dark Academia is the current theme:
-
-```lua
-do
-  local f = io.open(os.getenv("HOME") .. "/.local/state/omarchy/current/theme.name", "r")
-  local theme = f and f:read("*l")
-  if f then f:close() end
-  if theme == "dark-academia" then require("hypr.dark-academia") end
-end
-```
-
-### Fonts
+## Fonts
 
 The theme looks its best with two free fonts from Google Fonts:
 
